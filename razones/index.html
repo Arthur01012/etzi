@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>100 razones | Yaretzi Luzcelli</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <video class="ambient-video" autoplay muted loop playsinline aria-hidden="true" poster="../assets/characters/couple/Header.png">
+    <source src="../assets/videos/Video%20Project%202.mp4" type="video/mp4">
+  </video>
+  <main class="reasons-shell">
+    <header class="reasons-header">
+      <a class="back-link" href="../index.html">← volver a Luzecita</a>
+      <p class="eyebrow">para Yaretzi Luzcelli</p>
+      <div class="header-layout">
+        <div><h1>100 razones<br><em>que viven</em> en nosotros</h1><p class="intro">Una pequeña colección de palabras que salieron de nuestros chats. Sin inventar nada: solo Arturo y Luz queriéndose a su manera.</p></div>
+        <img src="../assets/characters/couple/Header.png" alt="Ilustración de nosotros" class="hero-memory">
+      </div>
+      <div class="chat-key"><span><b class="arturo-dot"></b> Arturo</span><span><b class="luz-dot"></b> Yaretzi Luzcelli</span></div>
+    </header>
+    <nav class="filter-bar" aria-label="Filtrar mensajes"><button class="filter active" data-filter="all">Todos <span id="totalCount">100</span></button><button class="filter" data-filter="Arturo">Arturo</button><button class="filter" data-filter="Luz">Luz</button><button class="filter" data-filter="story">Historias</button></nav>
+    <section class="reasons-grid" id="reasonsGrid" aria-live="polite"></section>
+
+    <footer><p>Con amor, desde nuestro chat hasta aquí.</p><a href="../index.html">regresar a nuestro universo ↗</a></footer>
+  </main>
+  <script src="../data/conversations/chat-reasons-fallback.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
