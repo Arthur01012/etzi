@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+:root,
+[data-theme="ink"] {
+  --bg-canvas: #0d0b10;
+  --bg-elevated: rgba(247, 224, 232, 0.045);
+  --bg-elevated-strong: rgba(21, 17, 24, 0.92);
+  --border-subtle: rgba(244, 173, 192, 0.16);
+  --border-strong: rgba(244, 173, 192, 0.42);
+  --shadow-card: 0 18px 40px -20px rgba(0, 0, 0, 0.72);
+  --shadow-pill: 0 8px 20px -10px rgba(0, 0, 0, 0.55);
+  --text-primary: #f9f3f5;
+  --text-secondary: #d7c7ce;
+  --text-muted: #a6929b;
+  --accent-strawberry: #f4adc0;
+  --accent-strawberry-soft: rgba(244, 173, 192, 0.14);
+  --accent-crimson: #c74b63;
+  --accent-lavender: #d6c8f0;
+  --btn-text: #160d12;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+[data-theme="strawberry"] {
+  --bg-canvas: #fdf2f4;
+  --bg-elevated: rgba(255, 255, 255, 0.78);
+  --bg-elevated-strong: rgba(255, 252, 253, 0.96);
+  --border-subtle: rgba(74, 34, 48, 0.12);
+  --border-strong: rgba(182, 58, 92, 0.38);
+  --shadow-card: 0 16px 36px -18px rgba(130, 46, 72, 0.22);
+  --shadow-pill: 0 8px 18px -10px rgba(130, 46, 72, 0.22);
+  --text-primary: #241319;
+  --text-secondary: #563642;
+  --text-muted: #7f5a67;
+  --accent-strawberry: #c93b68;
+  --accent-strawberry-soft: rgba(201, 59, 104, 0.11);
+  --accent-crimson: #96223b;
+  --accent-lavender: #6e5699;
+  --btn-text: #fffafd;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+    transition: background-color 320ms var(--ease-out), color 320ms var(--ease-out);
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    overscroll-behavior: none;
+  }
+
+  ::selection {
+    background-color: var(--accent-strawberry);
+    color: var(--btn-text);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-strawberry);
+    outline-offset: 2px;
+  }
+
+  button,
+  [role="button"] {
+    touch-action: manipulation;
+    user-select: none;
+    transition: transform 150ms var(--ease-out), background-color 180ms var(--ease-out), border-color 180ms var(--ease-out), color 180ms var(--ease-out), opacity 180ms var(--ease-out);
+  }
+
+  button:active:not(:disabled),
+  [role="button"]:active {
+    transform: scale(0.97);
+  }
+}
+
+@media (pointer: coarse) {
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+  }
+}
+
+/* Superficies con elevación única (Craft Floor: borde limpio o sombra suave, nunca border + sombra dura) */
+.surface-card {
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  border-radius: 16px;
+  transition: transform 220ms var(--ease-out), border-color 200ms var(--ease-out), box-shadow 220ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .surface-card-interactive:hover {
+    transform: translateY(-2px);
+    border-color: var(--border-strong);
+  }
+}
+
+.surface-pill {
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-pill);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Cinta adhesiva washi tape (solo sobre la carta física) */
+.washi-tape {
+  background: rgba(244, 173, 192, 0.45);
+  border: 1px solid rgba(182, 58, 92, 0.25);
+  box-shadow: 0 4px 12px -4px rgba(0, 0, 0, 0.16);
+  backdrop-filter: blur(4px);
+}
+
+/* Hoja de libreta rayada para la carta (objeto físico real) */
+.ruled-letter-paper {
+  background-color: #fffaf5;
+  background-image: linear-gradient(
+    to bottom,
+    transparent 35px,
+    rgba(201, 59, 104, 0.16) 35px,
+    rgba(201, 59, 104, 0.16) 36px
+  );
+  background-size: 100% 36px;
+  color: #2b1820;
+  border: 1px solid rgba(150, 34, 59, 0.24);
+  box-shadow: 0 24px 48px -20px rgba(40, 12, 22, 0.32);
+  border-radius: 16px;
+}
+
+.ruled-letter-line {
+  line-height: 36px;
+}
+
+.display-heading {
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}

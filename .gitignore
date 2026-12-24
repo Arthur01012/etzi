@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+*.local
+WhatsApp Chat with Kachorrita.zip
+WhatsApp Chat with Kachorrita.txt
+WhatsApp Chat with Kachorrita/
+data/conversations/*.txt

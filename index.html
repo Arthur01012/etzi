@@ -1,79 +1,65 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="Un rincón de luna, música y recuerdos para Castorsita.">
-	<title>Luzecita | Un pedacito de nosotros</title>
-	<link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-	<div class="sky-decor" aria-hidden="true">
-		<span class="star star-one"></span><span class="star star-two"></span>
-		<span class="star star-three"></span><span class="star star-four"></span>
-	</div>
-	<video class="ambient-video" autoplay muted loop playsinline aria-hidden="true" poster="assets/characters/couple/Header.png">
-		<source src="assets/videos/Video%20Project.mp4" type="video/mp4">
-	</video>
-	<main class="site-shell">
-		<section class="welcome-view view is-active" id="welcome" aria-labelledby="welcome-title">
-			<div class="moon-orbit" aria-hidden="true"><span class="moon"></span><span class="orbit-dot"></span></div>
-			<div class="welcome-copy">
-				<p class="eyebrow">para mi Castorsita</p>
-				<h1 id="welcome-title">Luzecita<span>♡</span></h1>
-				<p class="lead">Un rinconcito hecho de canciones, mensajitos y todas esas pequeñas cosas que me hacen pensar en ti.</p>
-				<button class="primary-button enter-button" data-go="menu">Entrar a nuestro rinconcito <span>→</span></button>
-				<p class="tiny-note">pon tu canción favorita y quédate un ratito</p>
-			</div>
-			<div class="character-row" aria-label="Nuestros personajes favoritos">
-				<figure class="character character-melody"><img src="assets/characters/couple/Header.png" alt="My Melody" loading="eager"><figcaption>My Melody</figcaption></figure>
-				<figure class="character character-purin"><img src="assets/characters/pompompurin/5-Pompompurin.jpg" alt="Pompompurin" loading="lazy"><figcaption>Pompompurin</figcaption></figure>
-				<figure class="character character-memory"><img src="assets/characters/couple/Tu%20y%20yo.png" alt="Un recuerdo de los dos" loading="lazy"><figcaption>tú y yo</figcaption></figure>
-			</div>
-		</section>
+<html lang="es" data-theme="ink">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
-		<section class=-"menu-view view" id="menu" aria-labelledby="menu-title" hidden>
-			<header class="topbar"><button class="text-button" data-go="welcome">← inicio</button><span class="topbar-mark">L + A</span><span class="topbar-date">desde 2026</span></header>
-			<div class="menu-intro">
-				<p class="eyebrow">elige un pedacito</p>
-				<h2 id="menu-title">Nuestro pequeño universo</h2>
-				<p>Todo lo bonito que hemos ido juntando, guardado aquí para volver a visitarlo.</p>
-			</div>
-			<div class="menu-grid">
-				<button class="menu-card card-reasons" data-go="reasons"><span class="card-number">01</span><span class="card-icon">♡</span><strong>100 razones</strong><small>Las palabras que me llevan a ti.</small><span class="card-arrow">↗</span></button>
-				<button class="menu-card card-letter" data-go="letter"><span class="card-number">02</span><span class="card-icon">☾</span><strong>Una cartita</strong><small>Para leerte cuando me extrañes.</small><span class="card-arrow">↗</span></button>
-				<button class="menu-card card-music" data-go="music"><span class="card-number">03</span><span class="card-icon">♫</span><strong>Nuestra playlist</strong><small>Canciones con tu nombre.</small><span class="card-arrow">↗</span></button>
-				<button class="menu-card card-gallery" data-go="gallery"><span class="card-number">04</span><span class="card-icon">✦</span><strong>Galería de ternura</strong><small>Fotografías que nos llenan de alegría.</small><span class="card-arrow">↗</span></button>
-			</div>
-			<p class="menu-footer">hecho con sueño, amor y un poquito de luna</p>
-		</section>
+    <title>Luzecita | Tinta &amp; Fresa</title>
+    <meta
+      name="description"
+      content="Un rincón interactivo de poesía, música, fotografía en blanco y negro y aroma a fresas. Para Yaretzi Luzcelli."
+    />
+    <meta name="author" content="Arturo" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#0d0b10" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fdf2f4" media="(prefers-color-scheme: light)" />
+    <meta name="color-scheme" content="dark light" />
 
-		<section class="content-view view" id="reasons" aria-labelledby="reasons-title" hidden>
-			<div class="content-heading"><button class="text-button" data-go="menu">← menú</button><p class="eyebrow">01 / palabras guardadas</p><h2 id="reasons-title">100 razones para quererte</h2><p>Algunas frases nacieron en nuestras conversaciones; todas terminan en el mismo lugar: tú.</p></div>
-			<div class="quote-grid" id="quoteGrid"></div>
-			<a class="primary-button inline-button" href="razones/index.html">ver las 100 razones completas <span>↗</span></a>
-		</section>
+    <!-- Iconos de My Melody (Favicon + Apple + PWA) -->
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
 
-		<section class="content-view view" id="letter" aria-labelledby="letter-title" hidden>
-			<div class="content-heading"><button class="text-button" data-go="menu">← menú</button><p class="eyebrow">02 / para ti</p><h2 id="letter-title">Mi lugar seguro</h2></div>
-			<article class="letter-paper"><p>Mi amor,</p><p>Contigo los días tienen otra música. Me gusta cómo podemos pasar horas hablando sim parar hacerca de cosas completamente random hasta de nuestros sueños, y cómo hasta la distancia se vuelve pequeña cuando apareces en mi mente.</p><p>Gracias por ser mi calma, por hacerme reír y por dejarme conocer cada una de tus versiones. Quiero seguir juntando momentos contigo, hasta que la vida se parezca a todo lo que imaginamos.</p><p class="signature">Siempre tuyo,<br><strong>Arturo ♡</strong></p></article>
-		</section>
+    <!-- iOS Web App -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Luzecita" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 
-		<section class="content-view view" id="music" aria-labelledby="music-title" hidden>
-			<div class="content-heading"><button class="text-button" data-go="menu">← menú</button><p class="eyebrow">03 / dale play</p><h2 id="music-title">Canciones para nosotros</h2><p>Una playlist para las noches de insomnio, los viajes y todos los “te extraño”.</p></div>
-			<div class="playlist-stack">
-				<div class="spotify-frame"><iframe title="Playlist de Spotify para nosotros" src="https://open.spotify.com/embed/playlist/2UiSKv4Zmr0Wp0dWzJNQM3?utm_source=generator&si=4200a83d7776414a" width="100%" height="352" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div>
-				<div class="spotify-frame"><iframe title="Segunda playlist de Spotify para nosotros" src="https://open.spotify.com/embed/playlist/6o3z3zSA5VCG1jAIE3jSUM?utm_source=generator&theme=0" width="100%" height="352" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div>
-			</div>
-			<div class="song-fragments" id="songFragments"></div>
-		</section>
+    <!-- Open Graph (WhatsApp, Instagram, Discord, Facebook) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:site_name" content="Luzecita" />
+    <meta property="og:title" content="Luzecita | Tinta &amp; Fresa" />
+    <meta
+      property="og:description"
+      content="Donde tu noche oscura en blanco y negro, tus guitarras y tu poesía se encuentran con tu lado dulce que huele a fresas."
+    />
+    <meta property="og:url" content="https://arthur01012.github.io/etzi/" />
+    <meta property="og:image" content="https://arthur01012.github.io/etzi/og-cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Luzecita — Tinta Nocturna y Aroma a Fresas con My Melody" />
 
-		<section class="content-view view" id="gallery" aria-labelledby="gallery-title" hidden>
-			<div class="content-heading"><button class="text-button" data-go="menu">← menú</button><p class="eyebrow">04 / nuestro mood</p><h2 id="gallery-title">Ternura en imágenes</h2><p>nuestros recuerdos favoritos en una misma constelación.</p></div>
-			<div class="photo-grid" id="photoGrid"></div>
-		</section>
-	</main>
-	<script src="js/script.js"></script>
-	<script src="js/photos.js"></script>
-</body>
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Luzecita | Tinta &amp; Fresa" />
+    <meta
+      name="twitter:description"
+      content="Poemas, canciones, galería VSCO + álbum compartido y 1,000 razones reales para Yaretzi Luzcelli."
+    />
+    <meta name="twitter:image" content="https://arthur01012.github.io/etzi/og-cover.png" />
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
