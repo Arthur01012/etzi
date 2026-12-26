@@ -10,7 +10,7 @@ export interface SharedAlbumPhoto {
 
 export const SHARED_ALBUM_URL = 'https://photos.app.goo.gl/eNw78BxpVY35fpie9';
 export const SHARED_ALBUM_DIRECT_URL = 'https://photos.google.com/share/AF1QipPo4DNDJmUZ2kh0td_e9euqNMmYgCzp5ncDoxynpDc6T6XtsK5GmE0P8b5VQ5L3fg?key=RVNCY1Nab2s1SnBVVjZ2QmtSR0w5XzVvRWZiTEtn';
-export const LAST_ALBUM_SYNC = '2026-12-25 22:14 UTC';
+export const LAST_ALBUM_SYNC = '2026-12-26 03:29 UTC';
 
 export type CompactPhotoTuple = [string, number, number];
 
